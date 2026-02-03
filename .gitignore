@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Data files (raw or generated)
+*.xlsx
+*.csv
+
+# Model artifacts
+*.joblib
+
+# Virtual environments
+venv/
+.env/
+
+# OS junk
+.DS_Store
+Thumbs.db
